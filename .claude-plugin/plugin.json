@@ -1,0 +1,19 @@
+{
+  "name": "design-studio",
+  "version": "1.0.0",
+  "description": "Five design skill sets joined into one: Anthropic frontend-design, Taste Skill (leonxlnx), Impeccable (pbakaus), UI UX Pro Max (nextlevelbuilder) and Emil Kowalski's design engineering skills, led by one design-studio skill that runs them as a single workflow.",
+  "author": {
+    "name": "Anthony Otoide"
+  },
+  "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md",
+  "keywords": [
+    "design",
+    "frontend",
+    "ui",
+    "ux",
+    "taste",
+    "motion",
+    "animation",
+    "portfolio"
+  ]
+}

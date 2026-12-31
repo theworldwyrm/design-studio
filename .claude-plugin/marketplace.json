@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "design-studio",
+  "owner": { "name": "Anthony Otoide" },
+  "metadata": { "description": "Anthony's combined design toolkit for Claude Code." },
+  "plugins": [
+    {
+      "name": "design-studio",
+      "source": "./",
+      "description": "One plugin with five design skill sets (frontend-design, Taste, Impeccable, UI UX Pro Max, Emil Kowalski) and a design-studio skill that runs them as one workflow.",
+      "version": "1.0.0",
+      "category": "design"
+    }
+  ]
+}
